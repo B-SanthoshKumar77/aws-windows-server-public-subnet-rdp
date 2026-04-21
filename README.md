@@ -1,0 +1,1 @@
+# aws-windows-server-public-subnet-rdp
